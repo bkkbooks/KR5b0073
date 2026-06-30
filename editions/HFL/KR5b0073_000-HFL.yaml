@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR5b0073/HFL/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 太上洞玄靈寳素臺眞符序衣四素靈符者天師翟君乾祐乾元中白黄鶴山泝流入蜀至巫山峽躭翫林泉周歴峯岫躊躕歲餘南至清江北及上庸周旋千餘里神墟靈跡巖扃洞室靡不臨眺一夕夢眞人長丈餘素衣華冠立於層崖之上俯而視之若有所命君翌日登天尊峯瞻仰禮謁果見眞人也俄於天尊手中得丹書一軸拜而受之即素靈符也按而書用蠲痾療疾微魔制靈驅役鬼神迴尸起死召置風雨鞭策虎狼三峡之人大享其惠天寳中韶入内殿順風問道復還仙都山其後平昌段成式與當時朝彦荆郢帥臣咸師奉之累年乃得道而去有得此符者傳以赦人用之必驗余天復丙寅嵗請經於平都山復得其本編入三洞藏中冀將來同好共知濟物之志焉廣成杜光庭序
+  hash: sha256:ac55274fd617e75fbbe9447368d2599173110adac9d4c34a61d3d52347896756
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5b0073_HFL_000-001a, image: hfl/0184/0184-004.png}
+metadata:
+  title: 太上洞玄靈寶素靈真符
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+  date: '2015-08-28 23:48:20.299050'
+  source:
+    repository: kanripo
+    path: KR5b0073/KR5b0073_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+hash: sha256:4ea09fd0e90e64ad0c0ca0d47d0310a983b4ca8f193a9d7fbe40f0dcf9d0e2ba
